@@ -72,7 +72,7 @@ AI-Productivity-Toolkit/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/maddulurirahul/AI-Productivity-Toolkit
 ```
 
 ### 2. Navigate to the project
